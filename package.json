@@ -1,0 +1,10 @@
+{
+  "name": "peer-check",
+  "version": "1.0.0",
+  "description": "100% client-side bulk document similarity and deduplication tool",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "license": "MIT"
+}
